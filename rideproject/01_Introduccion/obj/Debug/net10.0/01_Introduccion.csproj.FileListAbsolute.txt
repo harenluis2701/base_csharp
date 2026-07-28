@@ -1,0 +1,14 @@
+/home/cohorte5/Escritorio/rideproject/01_Introduccion/bin/Debug/net10.0/01_Introduccion
+/home/cohorte5/Escritorio/rideproject/01_Introduccion/bin/Debug/net10.0/01_Introduccion.deps.json
+/home/cohorte5/Escritorio/rideproject/01_Introduccion/bin/Debug/net10.0/01_Introduccion.runtimeconfig.json
+/home/cohorte5/Escritorio/rideproject/01_Introduccion/bin/Debug/net10.0/01_Introduccion.dll
+/home/cohorte5/Escritorio/rideproject/01_Introduccion/bin/Debug/net10.0/01_Introduccion.pdb
+/home/cohorte5/Escritorio/rideproject/01_Introduccion/obj/Debug/net10.0/01_Introduccion.GeneratedMSBuildEditorConfig.editorconfig
+/home/cohorte5/Escritorio/rideproject/01_Introduccion/obj/Debug/net10.0/01_Introduccion.AssemblyInfoInputs.cache
+/home/cohorte5/Escritorio/rideproject/01_Introduccion/obj/Debug/net10.0/01_Introduccion.AssemblyInfo.cs
+/home/cohorte5/Escritorio/rideproject/01_Introduccion/obj/Debug/net10.0/01_Introduccion.csproj.CoreCompileInputs.cache
+/home/cohorte5/Escritorio/rideproject/01_Introduccion/obj/Debug/net10.0/01_Introduccion.dll
+/home/cohorte5/Escritorio/rideproject/01_Introduccion/obj/Debug/net10.0/refint/01_Introduccion.dll
+/home/cohorte5/Escritorio/rideproject/01_Introduccion/obj/Debug/net10.0/01_Introduccion.pdb
+/home/cohorte5/Escritorio/rideproject/01_Introduccion/obj/Debug/net10.0/01_Introduccion.genruntimeconfig.cache
+/home/cohorte5/Escritorio/rideproject/01_Introduccion/obj/Debug/net10.0/ref/01_Introduccion.dll

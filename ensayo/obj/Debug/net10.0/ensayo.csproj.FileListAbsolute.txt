@@ -1,0 +1,14 @@
+/home/cohorte5/Escritorio/rideproject/ensayo/bin/Debug/net10.0/ensayo
+/home/cohorte5/Escritorio/rideproject/ensayo/bin/Debug/net10.0/ensayo.deps.json
+/home/cohorte5/Escritorio/rideproject/ensayo/bin/Debug/net10.0/ensayo.runtimeconfig.json
+/home/cohorte5/Escritorio/rideproject/ensayo/bin/Debug/net10.0/ensayo.dll
+/home/cohorte5/Escritorio/rideproject/ensayo/bin/Debug/net10.0/ensayo.pdb
+/home/cohorte5/Escritorio/rideproject/ensayo/obj/Debug/net10.0/ensayo.GeneratedMSBuildEditorConfig.editorconfig
+/home/cohorte5/Escritorio/rideproject/ensayo/obj/Debug/net10.0/ensayo.AssemblyInfoInputs.cache
+/home/cohorte5/Escritorio/rideproject/ensayo/obj/Debug/net10.0/ensayo.AssemblyInfo.cs
+/home/cohorte5/Escritorio/rideproject/ensayo/obj/Debug/net10.0/ensayo.csproj.CoreCompileInputs.cache
+/home/cohorte5/Escritorio/rideproject/ensayo/obj/Debug/net10.0/ensayo.dll
+/home/cohorte5/Escritorio/rideproject/ensayo/obj/Debug/net10.0/refint/ensayo.dll
+/home/cohorte5/Escritorio/rideproject/ensayo/obj/Debug/net10.0/ensayo.pdb
+/home/cohorte5/Escritorio/rideproject/ensayo/obj/Debug/net10.0/ensayo.genruntimeconfig.cache
+/home/cohorte5/Escritorio/rideproject/ensayo/obj/Debug/net10.0/ref/ensayo.dll
